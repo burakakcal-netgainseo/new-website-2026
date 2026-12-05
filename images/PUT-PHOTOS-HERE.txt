@@ -1,0 +1,2 @@
+Put your photos here (trucks, crew, team, logo.png, og-image.jpg 1200x630).
+See README.md > Images for how to swap them into the pages.
