@@ -1,0 +1,6 @@
+# Replace [YOUR-DOMAIN] with your real domain
+User-agent: *
+Allow: /
+Disallow: /thank-you.html
+
+Sitemap: https://[YOUR-DOMAIN]/sitemap.xml
